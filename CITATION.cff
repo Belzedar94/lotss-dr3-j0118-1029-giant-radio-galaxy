@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset or verification code, please cite it as below."
+title: "J0118+1029: A Brand-New 18.80' (~4.8-5.0 Mpc) Episodic Giant Radio Galaxy in LoTSS DR3-Only Sky Across Six Radio Surveys and Three Independent Nights"
+authors:
+  - family-names: "Jiménez Alba"
+    given-names: "David"
+    alias: "@noemascope"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/Belzedar94/lotss-dr3-j0118-1029-giant-radio-galaxy"
+keywords:
+  - "Giant Radio Galaxy"
+  - "GRG"
+  - "J0118+1029"
+  - "WISEA J011838.76+102928.6"
+  - "LOFAR"
+  - "LoTSS DR3"
+  - "VLASS"
+  - "FIRST"
+  - "NVSS"
